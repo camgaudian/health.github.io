@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-radius="soft" data-buttons="solid">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Health &amp; Wellness Practice: quiz, flashcards and timed exam</title>
+  <meta name="description" content="Study 186 health and wellness review questions with answers as a scored quiz, flip cards or an exam against the clock.">
+  <meta property="og:title" content="Health &amp; Wellness Practice">
+  <meta property="og:description" content="186 review questions with answers: quiz, flashcards and a timed exam.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <!-- <link rel="canonical" href="https://health.gaudian.dev/"> -->
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#eef0f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b0c0e'/><text x='16' y='22.5' font-family='Arial,sans-serif' font-size='18' font-weight='600' text-anchor='middle' fill='%23eef0f3'>H</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" type="button" id="brand" aria-label="Health &amp; Wellness Practice, back to start">Health &amp; Wellness Practice</button>
+      <button class="icon-btn" type="button" id="theme-toggle" aria-label="Switch to dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="app" class="container"></main>
+  <noscript><p class="container">This quiz needs JavaScript turned on.</p></noscript>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
